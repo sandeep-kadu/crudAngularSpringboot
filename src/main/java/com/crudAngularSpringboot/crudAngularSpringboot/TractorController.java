@@ -7,7 +7,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/tractors")
-@CrossOrigin(origins = "http://localhost:4200") // allow Angular dev server cors
+@CrossOrigin(origins = "http://localhost:4200") // allow Angular dev server
 public class TractorController {
 
   private final TractorRepository repo;
